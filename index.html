@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Portafolio de Aitor Perez Iñiguez de Heredia, desarrollador de software y frontend en Zaragoza." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6/css/flag-icons.min.css" />
+  <link rel="stylesheet" href="main.css" />
+  <title>Aitor Perez — Desarrollador de Software & Frontend</title>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">Aitor<span>.dev</span></a>
+    <div class="nav-links">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <button id="langToggle" aria-label="Cambiar idioma" title="Cambiar a inglés">
+        <span id="langFlag" class="fi fi-us"></span>
+      </button>
+      <button id="darkModeToggle" aria-label="Cambiar tema">
+        <span id="darkModeIcon">🌙</span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content reveal">
+      <span class="status-badge">● Disponible para oportunidades · Zaragoza</span>
+      <img src="assets/image/Foto carnet Aitor.webp"
+           alt="Foto de perfil de Aitor Perez"
+           class="profile-pic" />
+      <h1>Aitor Perez <span class="gradient-text">Iñiguez de Heredia</span></h1>
+      <p class="hero-subtitle">
+        Desarrollador de Software & Frontend con doble Grado Superior en <strong>DAW y DAM</strong>.
+        Construyo interfaces rápidas, accesibles y conectadas a APIs reales con JavaScript y React.
+      </p>
+      <div class="cta-group">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="assets/archivos/CV AITOR PÉREZ DESARROLLADOR SOFTWARE.pdf" download class="btn btn-secondary">Descargar CV</a>
+        <a href="https://www.linkedin.com/in/aitor-perez-iniguez-de-heredia" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+        <a href="https://github.com/aitorpereziniguezdeheredia" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre-mi" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Perfil</span>
+        <h2>Sobre mí</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-text">
+          Soy un desarrollador junior con más de 680 horas de formación específica en tecnologías web y experiencia práctica tanto en proyectos personales desplegados en producción como en entornos reales de cliente y empresa. Me enfoco en el código limpio, la atención al detalle y el aprendizaje continuo (actualmente especializándome en IA y Big Data).
+        </p>
+        <ul class="quick-info">
+          <li><span>📍</span> Zaragoza, España</li>
+          <li><span>📧</span> aitor3080@gmail.com</li>
+          <li><span>📱</span> +34 655 128 924</li>
+          <li><span>🗣️</span> Español · Inglés (básico-intermedio, en mejora)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="habilidades" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Stack</span>
+        <h2>Tecnologías y herramientas</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Responsive Design</span><span>Fetch / Async-Await</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>CMS & Web</h3>
+          <div class="tags">
+            <span>WordPress</span><span>Temas</span><span>Plugins</span><span>SEO on-page</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Herramientas & Otros</h3>
+          <div class="tags">
+            <span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Netlify</span><span>Python</span><span>RPG/ILE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Portafolio</span>
+        <h2>Proyectos destacados</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Juego web · GitHub Pages</span>
+          </div>
+          <h3>Gimkana del Tesoro Pirata</h3>
+          <p>Juego interactivo de 10 fases con progreso en tiempo real, victoria condicional y reinicio. Gestión de estado, navegación dinámica y diseño responsive en JavaScript puro.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+          <!-- Sustituye los # por tus enlaces reales al repo y la demo -->
+          <div class="project-links">
+            <a href="https://github.com/aitorpereziniguezdeheredia/gimkana" target="_blank" rel="noopener noreferrer">Código →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Plataforma web · CRUD</span>
+          </div>
+          <h3>K-RE Streetwear</h3>
+          <p>CRUD de usuarios con búsqueda en tiempo real, paginación, modales y login/registro usando <code>fetch</code> y <code>async/await</code>. Evolución documentada en 18 commits.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aitorpereziniguezdeheredia/K-RE-Streetwear" target="_blank" rel="noopener noreferrer">Código →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Sitio corporativo · Cliente real</span>
+          </div>
+          <h3>Asesoría Las Torres</h3>
+          <p>Diseño e implementación visual completa en WordPress, personalización de temas y plugins, SEO on-page y soporte técnico directo al cliente tras el despliegue.</p>
+          <div class="tags">
+            <span>WordPress</span><span>CSS3</span><span>SEO on-page</span>
+          </div>
+          <div class="project-links">
+            <a href="https://asesorialastorres.com" target="_blank" rel="noopener noreferrer">Ver web →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Trayectoria</span>
+        <h2>Experiencia profesional</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item card">
+          <div class="timeline-meta">2026 · 80 h</div>
+          <h3>Desarrollador Web (Prácticas) — Asesoría Las Torres</h3>
+          <ul>
+            <li>Diseño e implementación visual completa del sitio corporativo <em>asesorialastorres.com</em> en WordPress, personalizando temas y plugins.</li>
+            <li>Aplicación de SEO on-page durante el desarrollo.</li>
+            <li>Soporte técnico directo al cliente final tras el despliegue.</li>
+          </ul>
+        </div>
+        <div class="timeline-item card">
+          <div class="timeline-meta">2024 · 380 h</div>
+          <h3>Soporte Técnico / Colaborador Desarrollo (Prácticas) — Carreras (Plataforma COMET)</h3>
+          <ul>
+            <li>Implementación y corrección de funcionalidades en un entorno de producción real con Git.</li>
+            <li>Resolución de incidencias mediante sistema de tickets en coordinación con el equipo de desarrollo.</li>
+          </ul>
+        </div>
+        <div class="timeline-item card">
+          <div class="timeline-meta">2022 · 380 h</div>
+          <h3>Prácticas en Desarrollo — SEIDOR</h3>
+          <ul>
+            <li>Desarrollo en entorno empresarial real programando en RPG/ILE dentro de un equipo profesional.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Estudios</span>
+        <h2>Formación y certificaciones</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Titulaciones</h3>
+          <ul class="clean-list">
+            <li><strong>GS Desarrollo de Aplicaciones Web (DAW)</strong><br />CPIFP Los Enlaces · 2024 – 2026</li>
+            <li><strong>GS Desarrollo de Aplicaciones Multiplataforma (DAM)</strong><br />CPIFP Los Enlaces · 2020 – 2023</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Especialización y certificados</h3>
+          <ul class="clean-list">
+            <li><strong>Inteligencia Artificial y Big Data</strong><br />FP Virtual Aragón · Actualmente (430 h)</li>
+            <li><strong>Desarrollo de Aplicaciones en Python</strong><br />FP Virtual Aragón · 2026 (430 h)</li>
+            <li><strong>FCD0210 — Desarrollo con Tecnologías Web</strong><br />Kings Corner · 2025 – 2026 (600 h)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Hablemos</span>
+        <h2>Contacto</h2>
+      </div>
+      <form action="https://formsubmit.co/aitor3080@gmail.com" method="POST" class="card contact-form">
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://aitorpereziniguezdeheredia.github.io/Aitor-Perez-Iniguez-de-Heredia/" />
+        <div class="form-row">
+          <div>
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required placeholder="Tu nombre" />
+          </div>
+          <div>
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required placeholder="tu@correo.com" />
+          </div>
+        </div>
+        <div>
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Cuéntame sobre el puesto o proyecto..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="topBtn" aria-label="Volver arriba">↑</button>
+
+  <footer>
+    <p>© 2026 Aitor Perez Iñiguez de Heredia · Hecho con HTML, CSS y JS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

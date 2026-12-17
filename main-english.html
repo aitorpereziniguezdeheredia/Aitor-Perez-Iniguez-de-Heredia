@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Portfolio of Aitor Perez Iñiguez de Heredia, Junior Software and Frontend Developer based in Zaragoza, Spain." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6/css/flag-icons.min.css" />
+  <link rel="stylesheet" href="main.css" />
+  <title>Aitor Perez — Software & Frontend Developer</title>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">Aitor<span>.dev</span></a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button id="langToggle" aria-label="Switch language" title="Switch to Spanish">
+        <span id="langFlag" class="fi fi-es"></span>
+      </button>
+      <button id="darkModeToggle" aria-label="Toggle theme">
+        <span id="darkModeIcon">🌙</span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content reveal">
+      <span class="status-badge">● Open to opportunities · Zaragoza, Spain</span>
+      <img src="assets/image/Foto carnet Aitor.webp"
+           alt="Profile picture of Aitor Perez"
+           class="profile-pic" />
+      <h1>Aitor Perez <span class="gradient-text">Iñiguez de Heredia</span></h1>
+      <p class="hero-subtitle">
+        Junior Software & Frontend Developer with dual Higher Technician degrees in <strong>Web (DAW) and Multiplatform (DAM) Development</strong>.
+        I build fast, accessible interfaces connected to real APIs with JavaScript and React.
+      </p>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="assets/archivos/CV AITOR PÉREZ DESARROLLADOR SOFTWARE.pdf" download class="btn btn-secondary">Download CV</a>
+        <a href="https://www.linkedin.com/in/aitor-perez-iniguez-de-heredia" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+        <a href="https://github.com/aitorpereziniguezdeheredia" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Profile</span>
+        <h2>About me</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-text">
+          I am a junior developer with over 680 hours of specialized web development training and hands-on experience across personal projects deployed to production as well as real client and enterprise environments. I focus on clean code, attention to detail, and continuous learning (currently specializing in AI and Big Data).
+        </p>
+        <ul class="quick-info">
+          <li><span>📍</span> Zaragoza, Spain</li>
+          <li><span>📧</span> aitor3080@gmail.com</li>
+          <li><span>📱</span> +34 655 128 924</li>
+          <li><span>🗣️</span> Spanish · English (basic-intermediate, actively improving)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Stack</span>
+        <h2>Technologies & tools</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Responsive Design</span><span>Fetch / Async-Await</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>CMS & Web</h3>
+          <div class="tags">
+            <span>WordPress</span><span>Themes</span><span>Plugins</span><span>On-page SEO</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Tools & Others</h3>
+          <div class="tags">
+            <span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Netlify</span><span>Python</span><span>RPG/ILE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2>Featured projects</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Web game · GitHub Pages</span>
+          </div>
+          <h3>Gimkana del Tesoro Pirata</h3>
+          <p>Interactive 10-stage web game featuring real-time progress, conditional victory, and reset functionality. State management, dynamic navigation, and responsive design built with vanilla JavaScript.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+          <!-- Replace with exact repository and live demo links -->
+          <div class="project-links">
+            <a href="https://github.com/aitorpereziniguezdeheredia/gimkana" target="_blank" rel="noopener noreferrer">Code →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Web platform · CRUD</span>
+          </div>
+          <h3>K-RE Streetwear</h3>
+          <p>User management CRUD featuring real-time search, pagination, modals, and login/registration using <code>fetch</code> and <code>async/await</code>. Evolution documented across 18 commits.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aitorpereziniguezdeheredia/K-RE-Streetwear" target="_blank" rel="noopener noreferrer">Code →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-type">Corporate site · Real client</span>
+          </div>
+          <h3>Asesoría Las Torres</h3>
+          <p>End-to-end visual design and implementation in WordPress, custom themes and plugins, on-page SEO, and direct technical support for the client after launch.</p>
+          <div class="tags">
+            <span>WordPress</span><span>CSS3</span><span>On-page SEO</span>
+          </div>
+          <div class="project-links">
+            <a href="https://asesorialastorres.com" target="_blank" rel="noopener noreferrer">Visit site →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Career</span>
+        <h2>Professional experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item card">
+          <div class="timeline-meta">2026 · 80 h</div>
+          <h3>Web Developer (Intern) — Asesoría Las Torres</h3>
+          <ul>
+            <li>Designed and implemented the complete visual front end of the corporate website <em>asesorialastorres.com</em> in WordPress, customizing themes and plugins.</li>
+            <li>Applied on-page SEO fundamentals throughout development.</li>
+            <li>Provided direct technical support to the end client after deployment.</li>
+          </ul>
+        </div>
+        <div class="timeline-item card">
+          <div class="timeline-meta">2024 · 380 h</div>
+          <h3>Technical Support / Development Collaborator (Intern) — Carreras (COMET Platform)</h3>
+          <ul>
+            <li>Implemented and fixed features in a live production environment using Git for version control.</li>
+            <li>Resolved technical incidents via a ticketing system in coordination with the development team.</li>
+          </ul>
+        </div>
+        <div class="timeline-item card">
+          <div class="timeline-meta">2022 · 380 h</div>
+          <h3>Development Intern — SEIDOR</h3>
+          <ul>
+            <li>First experience in an enterprise development environment, programming in RPG/ILE within a professional team.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Background</span>
+        <h2>Education & certifications</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Degrees</h3>
+          <ul class="clean-list">
+            <li><strong>Higher Technician in Web Application Development (DAW)</strong><br />CPIFP Los Enlaces · 2024 – 2026</li>
+            <li><strong>Higher Technician in Multiplatform Application Development (DAM)</strong><br />CPIFP Los Enlaces · 2020 – 2023</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Specialization & certificates</h3>
+          <ul class="clean-list">
+            <li><strong>Artificial Intelligence & Big Data</strong><br />FP Virtual Aragón · Ongoing (430 h)</li>
+            <li><strong>Application Development in Python</strong><br />FP Virtual Aragón · 2026 (430 h)</li>
+            <li><strong>FCD0210 — Web Technologies Development</strong><br />Kings Corner · 2025 – 2026 (600 h)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">Let's talk</span>
+        <h2>Contact</h2>
+      </div>
+      <form action="https://formsubmit.co/aitor3080@gmail.com" method="POST" class="card contact-form">
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://aitorpereziniguezdeheredia.github.io/Aitor-Perez-Iniguez-de-Heredia/main-english.html" />
+        <div class="form-row">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@email.com" />
+          </div>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell me about the role or project..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="topBtn" aria-label="Back to top">↑</button>
+
+  <footer>
+    <p>© 2026 Aitor Perez Iñiguez de Heredia · Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
