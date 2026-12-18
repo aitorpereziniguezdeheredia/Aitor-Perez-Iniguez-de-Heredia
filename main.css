@@ -351,6 +351,32 @@ input:focus, textarea:focus {
 }
 #topBtn:hover { border-color: var(--accent); }
 
+.email-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.copy-btn {
+  margin-left: auto;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.copy-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
 footer {
   text-align: center;
   padding: 28px 20px;
@@ -364,3 +390,4 @@ footer {
   .about-grid, .form-row { grid-template-columns: 1fr; }
   .hero { padding: 48px 16px 40px; }
 }
+

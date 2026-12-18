@@ -50,3 +50,22 @@ const observer = new IntersectionObserver(
   { threshold: 0.12 }
 );
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+// Copiar email al portapapeles
+const copyEmailBtn = document.getElementById("copyEmailBtn");
+const emailText = document.getElementById("emailText");
+
+if (copyEmailBtn && emailText) {
+  const defaultLabel = copyEmailBtn.textContent.trim();
+  copyEmailBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(emailText.textContent.trim());
+      copyEmailBtn.textContent = isEnglish ? "Copied!" : "¡Copiado!";
+      setTimeout(() => {
+        copyEmailBtn.textContent = defaultLabel;
+      }, 2000);
+    } catch {
+      copyEmailBtn.textContent = isEnglish ? "Error" : "Error";
+    }
+  });
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aitorpereziniguezdeheredia.github.io/Aitor-Perez-Iniguez-de-Heredia/sitemap.xml
+```[cite: 3]
